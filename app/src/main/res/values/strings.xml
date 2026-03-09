@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">ShopEase</string>
+
+    <!-- Login -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue shopping</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="or_continue_with">Or continue with</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="google">Google</string>
+    <string name="facebook">Facebook</string>
+
+    <!-- Home -->
+    <string name="search_hint">Search products...</string>
+    <string name="categories">Categories</string>
+    <string name="recommended_for_you">Recommended For You</string>
+    <string name="flash_deals">Flash Deals</string>
+    <string name="see_all">See All</string>
+    <string name="home">Home</string>
+    <string name="explore">Explore</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="profile">Profile</string>
+
+    <!-- Product -->
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="description">Description</string>
+    <string name="reviews">Reviews</string>
+    <string name="size">Size</string>
+    <string name="color">Color</string>
+    <string name="quantity">Quantity</string>
+    <string name="in_stock">In Stock</string>
+    <string name="out_of_stock">Out of Stock</string>
+    <string name="free_delivery">Free Delivery</string>
+    <string name="easy_returns">Easy Returns</string>
+    <string name="secure_payment">Secure Payment</string>
+
+    <!-- Cart -->
+    <string name="my_cart">My Cart</string>
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="cart_empty_subtitle">Add items to get started</string>
+    <string name="start_shopping">Start Shopping</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="shipping">Shipping</string>
+    <string name="discount">Discount</string>
+    <string name="total">Total</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+    <string name="apply_coupon">Apply Coupon</string>
+    <string name="coupon_hint">Enter coupon code</string>
+    <string name="apply">Apply</string>
+
+    <!-- Payment -->
+    <string name="payment">Payment</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="credit_card">Credit Card</string>
+    <string name="debit_card">Debit Card</string>
+    <string name="upi">UPI</string>
+    <string name="net_banking">Net Banking</string>
+    <string name="cash_on_delivery">Cash on Delivery</string>
+    <string name="card_number">Card Number</string>
+    <string name="card_holder">Card Holder Name</string>
+    <string name="expiry_date">Expiry Date</string>
+    <string name="cvv">CVV</string>
+    <string name="shipping_address">Shipping Address</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="change">Change</string>
+
+    <!-- Order -->
+    <string name="order_confirmed">Order Confirmed!</string>
+    <string name="order_success_msg">Your order has been placed successfully</string>
+    <string name="order_id">Order ID</string>
+    <string name="estimated_delivery">Estimated Delivery</string>
+    <string name="order_details">Order Details</string>
+    <string name="continue_shopping">Continue Shopping</string>
+    <string name="track_order">Track Order</string>
+    <string name="items">items</string>
+    <string name="order_placed">Order Placed</string>
+    <string name="processing">Processing</string>
+    <string name="shipped">Shipped</string>
+    <string name="delivered">Delivered</string>
+</resources>

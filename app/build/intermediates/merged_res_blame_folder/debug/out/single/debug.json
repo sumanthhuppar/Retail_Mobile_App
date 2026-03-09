@@ -1,0 +1,182 @@
+[
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_success_badge.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_success_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_banner_gradient.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_banner_gradient.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_payment_selected.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_payment_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_cart_badge.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_cart_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_timeline_dot.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_timeline_dot.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_activity_product_list.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\activity_product_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_activity_payment.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\activity_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_rounded_card.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_rounded_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_item_product_grid.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\item_product_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_item_banner.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\item_banner.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_category_circle.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_category_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_activity_cart.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_activity_order.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\activity_order.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.shopease.app-main-35:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.shopease.app-main-35:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_social_button.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_social_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_login_gradient.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_login_gradient.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.shopease.app-main-35:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.shopease.app-main-35:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_success_circle.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_success_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_activity_product_detail.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\activity_product_detail.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_search_bar.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_search_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_timeline_dot_inactive.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_timeline_dot_inactive.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_quantity_selector.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_quantity_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_login_form.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_login_form.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_product_image.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_product_image.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_payment_option.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_payment_option.xml"
+    },
+    {
+        "merged": "com.shopease.app-merged_res-33:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.shopease.app-main-35:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_discount_badge.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_discount_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_button_outlined.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_button_outlined.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\drawable_bg_button_gradient.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\drawable\\bg_button_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-merged_res-33:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\Sumanth\\.gradle\\daemon\\9.0-milestone-1\\com.shopease.app-main-35:\\layout\\activity_home.xml"
+    }
+]
